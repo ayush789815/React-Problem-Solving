@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 import React from "react";
 import Counter from "./component/Counter";
 import ChipInput from "./component/ChipInput";
@@ -14,16 +14,5 @@ function App() {
 }
 
 export default App;
-=======
-import React from 'react'
-import ChipsInput from "./component/ChipsInput"
-function App() {
-  return (
-    <div className='w-full h-screen '>
-      <ChipsInput />
-    </div>
-  )
-}
 
-export default App
->>>>>>> 1d818e357c7c0ee0741e80aeee42d17053eb2b01
+
